@@ -2,12 +2,12 @@
 
 /**
  * Provinces of Algeria (Wilayas)
- * - 58 provinces
+ * - 69 provinces
  * 
  * Source:
  * - https://en.wikipedia.org/wiki/Provinces_of_Algeria
  * 
- * Updated: December 5, 2024
+ * Updated: December 2, 2026
  * By RAHMANI AbdElFattah <RAHMANI AbdElFattah@gmail.com> | @F7k-B0y
  * 
  * @author  Walid Yacine MAZED <w.mazed@mindscom.net>
@@ -45,7 +45,7 @@ $states['DZ'] = array(
 	'DZ-25' => _x('Constantine', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
 	'DZ-26' => _x('Médéa', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
 	'DZ-27' => _x('Mostaganem', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
-	'DZ-28' => _x('M\'Sila', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
+	'DZ-28' => _x('M’Sila', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
 	'DZ-29' => _x('Mascara', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
 	'DZ-30' => _x('Ouargla', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
 	'DZ-31' => _x('Oran', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
@@ -67,7 +67,7 @@ $states['DZ'] = array(
 	'DZ-47' => _x('Ghardaïa', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
 	'DZ-48' => _x('Relizane', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
 
-	// 10 new added provinces 
+	// 10 new added provinces (2019)
 	'DZ-49' => _x('Timimoun', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
 	'DZ-50' => _x('Bordj Badji Mokhtar', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
 	'DZ-51' => _x('Ouled Djellal', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
@@ -78,6 +78,19 @@ $states['DZ'] = array(
 	'DZ-56' => _x('Djanet', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
 	'DZ-57' => _x('El M’Ghair', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
 	'DZ-58' => _x('El Menia', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
+
+	// 11 new added provinces (2026)
+	'DZ-59' => _x('Aflou', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
+	'DZ-60' => _x('Barika', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
+	'DZ-61' => _x('El Kantara', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
+	'DZ-62' => _x('Bir El Ater', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
+	'DZ-63' => _x('El Aricha', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
+	'DZ-64' => _x('Ksar Chellala', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
+	'DZ-65' => _x('Aïn Oussera', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
+	'DZ-66' => _x('Messaad', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
+	'DZ-67' => _x('Ksar El Boukhari', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
+	'DZ-68' => _x('Bousaâda', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
+	'DZ-69' => _x('El Abiodh Sidi Cheikh', 'Algerian Provinces', 'states-cities-and-places-for-woocommerce'),
 );
 
 // Use this filter to handle the Provinces of Algeria
